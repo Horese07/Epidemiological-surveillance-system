@@ -1,4 +1,4 @@
-# 🦠 Système de Surveillance Épidémiologique Big Data
+# 🦠 Système de Surveillance Épidémiologique IoT, Reseau , Cloud AWS et Big Data
 
 **Real-time contact tracing platform for large-scale events using IoT, machine learning, and cloud computing**
 
